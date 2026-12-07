@@ -27,6 +27,7 @@ To design and develop a Library Management System using software engineering con
 
 ## USE CASE DIAGRAM
 
+<img width="672" height="402" alt="image" src="https://github.com/user-attachments/assets/a04e26b7-6fe3-4e55-b762-2a73bafb2ca6" />
 
 
 
